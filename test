@@ -1,0 +1,4 @@
+Create a contract client in the cli folder of the project root directory that can interact with contracts. backend/src/routes/README.md contains APIs related to database connections.
+
+
+You can refer to tests/deploy.py, tests/wallet.txt, tests/test.address, artifacts/ which contain deployment scripts, test wallets, deployed contract addresses, and compiled contract ABIs and bytecode respectively.
